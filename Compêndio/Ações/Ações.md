@@ -1,17 +1,17 @@
 São as atividades que um personagem faz quando a cena exige um certo controle de tempo por meio de Rodadas.
 
-Elas definem quanto tempo e atenção uma atividade exige quando é feita sob pressão, seja em um Combate, uma Perseguição ou uma Investigação tensa.
+Elas definem quanto tempo e atenção uma atividade exige quando é feita sob pressão, seja em um [[Confronto]], uma Perseguição ou uma Investigação tensa.
 
 Cada ação possui um custo, podendo ser de 1 a 3 [[Ação|Ações]], 1 [[Reação]] ou 1 [[Ação Livre]].
 
 Além disso, uma ação pode ter [[Modificadores]], que constituem regras adicionais para aquela ação.
 
 #### Ações Por Turno
-> Em um turno, você possui por padrão 3 [[Ação|Ações]] e 1 [[Reação]].
+> Em um turno, você possui por padrão 3 [[Ação|Ações]]. Durante uma Cena de [[Confronto]], você também possui 1 [[Reação]] por [[Rodada]].
 > 
 > [[Ação Livre|Ações Livres]] podem ser utilizadas de forma indefinida, sem possuir um limite fixo.
 > 
-> A quantidade de [[Ação|Ações]] e [[Reação|Reações]] por turno podem mudar devido a [[Condições]], [[Habilidades]], [[Magias]].
+> A quantidade de [[Ação|Ações]] por turno pode mudar devido a [[Condições]], [[Habilidades]] e [[Magias]].
 
 ### Tipos
 - [[Ação]].
