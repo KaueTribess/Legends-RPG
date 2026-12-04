@@ -12,8 +12,8 @@ Elas podem limitar ações, conceder vantagens, causar dano recorrente, mudar n�
 > Dependendo do nível, as rolagens contra uma condição podem receber [[Vantagem]], [[Desvantagem]] ou o personagem ou objeto pode ser completamente imune a ela.
 
 ### Lista
-- [[Cansado]].
 - [[Caído]].
+- [[Cansado]].
 - [[Colapsado]].
 - [[Concentrado]].
 - [[Crítico]].
@@ -22,14 +22,14 @@ Elas podem limitar ações, conceder vantagens, causar dano recorrente, mudar n�
 - [[Exausto]].
 - [[Fatigado]].
 - [[Ferido]].
+- [[Incapacitado]].
 - [[Morrendo]].
 - [[Morto]].
 - [[Revigorado]].
+- [[Surpreendido]].
 
 desencorajado
 silenciado
-incapacitado
-Exaustão
 
 ```
 - [[Afogando]].
@@ -67,6 +67,4 @@ Exaustão
 - [[Sangrando]].
 - [[Silenciado]].
 - [[Sonolento]].
-- [[Surpreendido]].
-
 ```

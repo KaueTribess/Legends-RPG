@@ -3,12 +3,12 @@
 ### Visão geral
 Uma [[Cenas|Cena]] de Exploração acontece quando as descobertas, oportunidades ou perigos de um ambiente orientam as escolhas dos personagens. Eles podem examinar o local, conversar com quem encontram e decidir como avançar.
 
-A Exploração não utiliza [[Cenas#Rodadas e Turnos|Rodadas]], [[Cenas#Rodadas e Turnos|Turnos]] ou [[Confronto#Iniciativa|Iniciativa]].
+A Exploração não utiliza [[Cenas#Rodadas e Turnos|Rodadas]] e [[Cenas#Rodadas e Turnos|Turnos]].
 
 ### Ciclo de Exploração
-1. [[#Apresentar]]
-2. [[#Decidir]]
-3. [[#Resolver]]
+1. [[#Apresentar]] — Descreva o que os personagens percebem.
+2. [[#Decidir]] — Escolha o que fazer e como agir.
+3. [[#Resolver]] — Resolva as tentativas e atualize a situação.
 
 Se houver algo novo a apresentar, o Mestre descreve o que mudou. Se a situação já estiver clara, os jogadores podem tomar a próxima decisão.
 

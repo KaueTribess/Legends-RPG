@@ -5,11 +5,13 @@ São as ações mais comuns e que praticamente qualquer personagem pode utilizar
 
 ### Lista
 - [[Abrir Fechadura]].
+- [[Ajudar com Obstáculo]].
 - [[Andar]].
 - [[Arrombar]].
 - [[Atacar]].
 - [[Ataque Oportuno]].
 - [[Cair]].
+- [[Carregar]].
 - [[Cavar]].
 - [[Conjurar]].
 - [[Contra-Atacar]].
@@ -17,6 +19,7 @@ São as ações mais comuns e que praticamente qualquer personagem pode utilizar
 - [[Escalar]].
 - [[Esquivar]].
 - [[Falar]].
+- [[Focar no Obstáculo]].
 - [[Interagir]].
 - [[Levantar]].
 - [[Levantar Guarda]].
@@ -24,6 +27,7 @@ São as ações mais comuns e que praticamente qualquer personagem pode utilizar
 - [[Rastejar]].
 - [[Se Segurar]].
 - [[Soltar]].
+- [[Superar Obstáculo]].
 - [[Usar Habilidade]].
 - [[Usar Truque de Arma]].
 - [[Voar]].

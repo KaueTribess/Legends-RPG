@@ -12,12 +12,9 @@ Seus pontos de [[Vida]] atuais estão iguais ou abaixo de 0, mas ainda são maio
 Toda regra que fizer você ficar Morrendo reduz seus pontos de [[Vida]] atuais a 0, caso estejam acima desse valor.
 
 ### Enquanto afetado
-- Você fica [[Caído]] no chão. Deixar de estar Morrendo não remove a condição Caído.
-- Você não pode utilizar [[Ação|Ações]] e [[Reação|Reações]].
+- Você fica [[Incapacitado]] enquanto estiver Morrendo.
 - Você deve escolher como vai lidar com a morte no início do seu próximo turno.
-- Perder ou recuperar pontos de [[Vida]] sem sair da faixa de Morrendo não encerra nem reinicia a condição.
-- Caso seus pontos de [[Vida]] atuais se tornem maiores do que 0, você perde Morrendo e deve realizar uma [[Rolagem de Perícia]] usando [[Constituição]] com [[Dificuldade|DT]] 20 para não aumentar em 1 seu nível de [[Exaustão]].
-- A condição [[Morto]] sempre prevalece sobre Morrendo. Caso seus pontos de [[Vida]] atuais fiquem iguais ou abaixo do negativo dos seus pontos de [[Vida]] máximos, você perde Morrendo e fica Morto imediatamente.
+- Caso seus pontos de [[Vida]] atuais se tornem maiores do que 0, você perde Morrendo e deve realizar um teste de [[Constituição]] com [[Dificuldade|DT]] 20 para não perder 2 pontos de   [[Disposição]].
 
 ### Lidando com a Morte
 Você deve escolher uma das 3 formas de lidar com a morte.

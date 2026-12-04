@@ -7,14 +7,16 @@
 ### Descrição
 Você chegou ao limite do cansaço, sem forças para continuar se esforçando.
 
-Você possui 0 pontos de Disposição.
+Você possui 0 pontos de [[Disposição]].
 
 ### Enquanto afetado
-- Você permanece consciente e pode perceber o ambiente, falar de forma limitada e tomar decisões narrativas.
-- Você não pode utilizar [[Ação|Ações]] ou [[Reação|Reações]], deslocar-se por conta própria nem realizar atividades que exijam esforço físico.
-- Efeitos de cura não podem fazer você recuperar pontos de [[Vida]].
-- Você não pode recuperar pontos de [[Energia]].
-- Você não pode recuperar pontos de Disposição por meios comuns, como alimentação e descanso. Somente um Tratamento de Colapso pode fazer você recuperar pontos de Disposição.
+- Você permanece consciente e pode perceber o ambiente, falar de forma limitada e tomar decisões.
+- Você não pode utilizar [[Ação|Ações]] e [[Reação|Reações]].
+- Você tem todas as suas [[Velocidades de Movimento]] reduzidas a 0 e elas não podem ser aumentadas.
+- Você sofre [[Desvantagem]] em todas as suas [[Rolagem de Perícia|Rolagens de Perícia]].
+- Seus pontos de [[Vida]] atuais ficam limitados à 1. Caso estejam acima desse limite, são reduzidos até ele.
+- Seus pontos de [[Energia]] atuais ficam limitados à 0. Caso estejam acima desse limite, são reduzidos até ele.
+- Você não pode recuperar pontos de [[Disposição]] por meios comuns, como alimentação e descanso. Somente um Tratamento de Colapso pode fazer você recuperar pontos de [[Disposição]].
 
 ### Sucumbindo ao Colapso
 Ao ficar Colapsado, inicia-se um prazo de 24 horas para você receber um Tratamento de Colapso.

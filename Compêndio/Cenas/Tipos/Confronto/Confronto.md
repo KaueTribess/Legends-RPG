@@ -5,12 +5,14 @@ Uma [[Cenas|Cena]] de Confronto acontece quando dois ou mais personagens entram 
 
 O objetivo de um Confronto nem sempre é derrotar todos os adversários. Pode ser proteger ou capturar um alvo, impedir um ritual, sobreviver por determinado tempo ou qualquer outro objetivo definido pelo Mestre.
 
+O Confronto utiliza [[Cenas#Rodadas e Turnos|Rodadas]] e [[Cenas#Rodadas e Turnos|Turnos]].
+
 ### Fluxo de um Confronto
-1. [[#Iniciando um Confronto|Início]] — defina participantes e situação.
-2. [[#Times|Times]] — organize os lados do conflito.
-3. [[#Iniciativa|Iniciativa]] — determine a ordem dos Times.
-4. [[#Rodadas e Turnos|Rodadas]] — alterne Times e resolva Turnos.
-5. [[#Encerrando um Confronto|Fim]] — encerre ou transicione a Cena.
+1. [[#Iniciando um Confronto|Início]] — Defina participantes e situação.
+2. [[#Times|Times]] — Organize os lados do conflito.
+3. [[#Iniciativa|Iniciativa]] — Determine a ordem dos Times.
+4. [[#Rodadas e Turnos|Rodadas]] — Alterne Times e resolva Turnos.
+5. [[#Encerrando um Confronto|Fim]] — Encerre ou transicione a Cena.
 
 ### Iniciando um Confronto
 Um Confronto começa quando uma ação hostil surpreende um ou mais personagens ou quando o Mestre determina que a [[Cenas|Cena]] deve começar.
@@ -93,4 +95,4 @@ O personagem torna seu [[#Time Elegível|Time elegível]] e pode agir quando ele
 ### Encerrando um Confronto
 O Confronto termina quando não existe mais oposição ativa, um objetivo encerra a disputa, todos os [[#Times]] abandonam o conflito ou o Mestre determina que [[#Rodadas e Turnos]] deixaram de ser necessários.
 
-Quando um Time foge e outro tenta alcançá-lo, o Confronto termina e uma Cena de Perseguição começa.
+Quando um Time foge e outro tenta alcançá-lo, o Confronto termina e uma [[Sistema/Compêndio/Cenas/Tipos/Perseguição/Perseguição|Cena de Perseguição]] começa.
