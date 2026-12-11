@@ -1,16 +1,16 @@
-São as atividades que um personagem faz quando a cena exige um certo controle de tempo por meio de Rodadas.
+As ações descrevem o que um personagem pode fazer quando a Cena exige controle do tempo.
 
 Elas definem quanto tempo e atenção uma atividade exige quando é feita sob pressão, seja em um [[Confronto]], uma Perseguição ou uma Investigação tensa.
 
-Cada ação possui um custo, podendo ser de 1 a 3 [[Ação|Ações]], 1 [[Reação]] ou 1 [[Ação Livre]].
+Em Cenas com Rodadas, o custo de uma ação pode ser de 1 a 3 [[Ação|Ações]], 1 [[Reação]] ou 1 [[Ação Livre]].
+
+Ações e [[Habilidades]] também podem ter custo em horas. O modificador [[Atividade]] indica que seu uso é restrito a uma Cena de Descanso.
 
 Além disso, uma ação pode ter [[Modificadores]], que constituem regras adicionais para aquela ação.
 
 #### Ações Por Turno
-> Em um turno, você possui por padrão 3 [[Ação|Ações]]. Durante uma Cena de [[Confronto]], você também possui 1 [[Reação]] por [[Rodada]].
-> 
+> Em um turno, você possui por padrão 3 [[Ação|Ações]] e 1 [[Reação]].
 > [[Ação Livre|Ações Livres]] podem ser utilizadas de forma indefinida, sem possuir um limite fixo.
-> 
 > A quantidade de [[Ação|Ações]] por turno pode mudar devido a [[Condições]], [[Habilidades]] e [[Magias]].
 
 ### Tipos

@@ -22,7 +22,7 @@ Você deve escolher uma das 3 formas de lidar com a morte.
 #### Apostando no destino
 Ao apostar no destino, você deixa a vida do personagem nas mãos da sorte.
 
-No início de cada um dos seus turnos, incluindo este, você deve realizar uma [[Rolagem]] com 1d20, sem adicionar modificadores, contra uma [[Dificuldade|DT]] de 11.
+No início de cada um dos seus turnos, incluindo este, você deve realizar uma [[Rolagem]] com `1d20`, sem adicionar modificadores, contra uma [[Dificuldade|DT]] de 11.
 
 - **Sucesso Crítico:** Você obtém 2 sucessos.
 - **Sucesso:** Você obtém 1 sucesso.
@@ -33,12 +33,12 @@ Quando você deixa de estar Morrendo, todos os sucessos e falhas acumulados são
 
 Caso você acumule 3 falhas, o personagem fica [[Morto]].
 
-Caso você acumule 3 sucessos, o personagem volta a ficar com 1 ponto de [[Vida]] e sofre a condição [[Incapacitado]] por 1d4 rodadas.
+Caso você acumule 3 sucessos, o personagem volta a ficar com 1 ponto de [[Vida]] e sofre a condição [[Incapacitado]] por `1d4` rodadas.
 
 #### Escapando com cicatrizes
 Ao escapar com cicatrizes, você garante a sobrevivência do personagem, mas deve pagar um preço por isso.
 
-Você deve escolher uma cicatriz permanente para o seu personagem. Após escolhê-la, personagem volta a ficar com 1 ponto de [[Vida]] e sofre a condição [[Incapacitado]] por 2d4 rodadas.
+Você deve escolher uma cicatriz permanente para o seu personagem. Após escolhê-la, personagem volta a ficar com 1 ponto de [[Vida]] e sofre a condição [[Incapacitado]] por `2d4` rodadas.
 
 #### Aceitando com um Grand Finale
 Ao aceitar seu destino com um Grand Finale, você escolhe encerrar a jornada do personagem em uma cena marcante.

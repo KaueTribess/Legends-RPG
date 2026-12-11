@@ -12,4 +12,6 @@ Nem toda situação exige uma Cena formal. Quando nenhuma estrutura específica 
 ### Tipos
 - [[Confronto]].
 - [[Exploração]].
+- [[Investigação]].
 - [[Sistema/Compêndio/Cenas/Tipos/Perseguição/Perseguição|Perseguição]].
+- [[Descanso]].

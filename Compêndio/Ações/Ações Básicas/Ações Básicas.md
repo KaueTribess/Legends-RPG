@@ -15,6 +15,7 @@ São as ações mais comuns e que praticamente qualquer personagem pode utilizar
 - [[Cavar]].
 - [[Conjurar]].
 - [[Contra-Atacar]].
+- [[Dormir]].
 - [[Encerrar Concentração]].
 - [[Escalar]].
 - [[Esquivar]].

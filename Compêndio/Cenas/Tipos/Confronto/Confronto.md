@@ -53,7 +53,7 @@ Os Reflexos do Time são calculados apenas quando sua posição na ordem é dete
 > **Exemplo:** um [[#Times|Time]] com valores de [[Reflexos]] 3, 4 e 6 possui Reflexos do Time 4.
 
 #### Determinando a ordem
-No início do Confronto, cada [[#Times|Time]] realiza uma rolagem de `1d20 + Reflexos do Time`.
+No início do Confronto, cada [[#Times|Time]] realiza uma rolagem de `1d20` + [[#Reflexos do Time]].
 
 Os [[#Times]] são ordenados do maior resultado para o menor. O primeiro [[#Times|Time]] da ordem torna-se o primeiro [[#Time Ativo|Time Ativo]].
 

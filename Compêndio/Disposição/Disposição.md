@@ -17,12 +17,15 @@ A Disposição de um personagem varia de 0 a 12 pontos e não pode ultrapassar e
 | 10–12 | [[Disposto]] |
 
 #### Ajuste diário
-> Ao final de cada dia de aventura, após aproximadamente 24 horas, ajuste a Disposição do personagem de acordo com sua alimentação e seu descanso.
+> Ao final de cada dia de aventura, ajuste a Disposição do personagem conforme o consumo de ração e o total de usos completos de [[Dormir]] em todas as [[Descanso|Cenas de Descanso]] daquele dia.
 
-|                         | Descanso concluído | Descanso não concluído |
-| ----------------------- | -----------------: | ---------------------: |
-| **Ração consumida**     |                 +2 |                     −1 |
-| **Ração não consumida** |                 −1 |                     −3 |
+| Usos completos de Dormir | Sem ração | Com ração |
+| --- | --- | --- |
+| 0 | −3 | −2 |
+| 1 | −2 | 0 |
+| 2 | −1 | +1 |
+| 3 | −1 | +2 |
+| 4 | −1 | +3 |
 
 ### Evitando o Colapso
 A [[Constituição]] oferece uma última oportunidade de permanecer de pé quando uma perda reduziria a Disposição a 0 ou menos.

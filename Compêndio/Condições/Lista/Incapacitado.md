@@ -2,7 +2,7 @@
 
 ### Informações
 - **Duração Padrão:** Indeterminada.
-- **Reaplicação:** Não reaplicável.
+- **Reaplicação:** Substitui a aplicação anterior.
 
 ### Descrição
 Você fica nocauteado, impossibilitado de perceber o mundo ao seu redor.
