@@ -19,6 +19,7 @@ Além disso, uma ação pode ter [[Modificadores]], que constituem regras adicio
 - [[Reação]].
 
 ### Lista de Ações Básicas
+- Ações para descanso: Pescar, Caçar, Cozinhar, Vigiar, Criar, Apresentar, Tocar.
 - Usar um item: Usar itens pode utilizar uma quantidade diferente de ações dependendo do seu tipo.
 - Se soltar: 1 Ação
 	- You attempt to escape from being [grabbed](https://2e.aonprd.com/Conditions.aspx?ID=20), [immobilized](https://2e.aonprd.com/Conditions.aspx?ID=24), or [restrained](https://2e.aonprd.com/Conditions.aspx?ID=33). Choose one creature, object, spell effect, hazard, or other impediment imposing any of those conditions on you. Attempt a check using your unarmed attack modifier against the DC of the effect. This is typically the [Athletics](https://2e.aonprd.com/Skills.aspx?ID=3) DC of a creature grabbing you, the [Thievery](https://2e.aonprd.com/Skills.aspx?ID=17) DC of a creature who tied you up, the spell DC for a spell effect, or the listed Escape DC of an object, hazard, or other impediment. You can attempt an [Acrobatics](https://2e.aonprd.com/Skills.aspx?ID=1) or [Athletics](https://2e.aonprd.com/Skills.aspx?ID=3) check instead of using your attack modifier if you choose (but this action still has the [attack](https://2e.aonprd.com/Traits.aspx?ID=15) trait).  
@@ -49,8 +50,6 @@ Além disso, uma ação pode ter [[Modificadores]], que constituem regras adicio
 - Agarrar: 1 Ação (Ataque):
 	- Permite tentar agarrar uma Criatura dentro do seu alcance corpo a corpo. Você realiza uma rolagem de [[Força]] contra uma rolagem de [[Força]] dele.
 	Caso você seja bem sucedido, o alvo sofre a condição Agarrado enquanto você puder mantê-lo ao seu alcance. Criaturas com dois ou mais tamanhos acima do usuário não podem ser agarradas por esta ação.
-- 
-- 
 - Empurrar: 1 Ação (Ataque)
 	- aaa
 - Salto a Distância: 2 Ações (Movimento)
