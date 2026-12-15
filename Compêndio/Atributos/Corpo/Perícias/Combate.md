@@ -1,7 +1,7 @@
 [[Corpo|<- Corpo]]
 
 ### Descrição
-É a perícia utilizada para realizar ataques corpo a corpo. 
+É utilizada para realizar ataques corpo a corpo.
 
 Personagens treinados em Combate dominam técnicas de luta avançadas e conseguem executar ataques precisos e mortais em combate corpo a corpo.
 

@@ -1,7 +1,7 @@
 [[Conhecimento|<- Conhecimento]]
 
 ### Descrição
-É a perícia que representa conhecimento sobre animais, plantas, fenômenos naturais e ecossistemas. 
+Representa conhecimento sobre animais, plantas, fenômenos naturais e ecossistemas.
 
 Personagens treinados em Natureza conseguem identificar plantas e animais, rastrear criaturas selvagens e prever mudanças climáticas.
 

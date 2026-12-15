@@ -1,7 +1,7 @@
 [[Social|<- Social]]
 
 ### Descrição
-É a perícia que representa capacidade de convencer, argumentar e influenciar outros através de razão e lógica. 
+Representa capacidade de convencer, argumentar e influenciar outros através de razão e lógica.
 
 Personagens treinados em Persuasão conseguem negociar acordos favoráveis, ganhar aliados e persuadir pessoas a agir conforme seus desejos.
 

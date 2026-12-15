@@ -1,7 +1,7 @@
 [[Social|<- Social]]
 
 ### Descrição
-É a perícia que representa capacidade de ameaçar, coagir e impor medo. 
+Representa capacidade de ameaçar, coagir e impor medo.
 
 Personagens treinados em Intimidação conseguem assustar os outros, extrair informações por meio da ameaça e dominar através do medo.
 

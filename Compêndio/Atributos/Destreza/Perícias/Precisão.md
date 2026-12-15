@@ -1,7 +1,7 @@
 [[Destreza|<- Destreza]]
 
 ### Descrição
-É a perícia utilizada para realizar ataques à distância. 
+É utilizada para realizar ataques à distância.
 
 Personagens treinados em Precisão dominam armas de longo alcance e conseguem executar disparos precisos.
 

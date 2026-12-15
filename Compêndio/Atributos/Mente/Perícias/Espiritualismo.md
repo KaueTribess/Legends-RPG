@@ -1,9 +1,9 @@
 [[Mente|<- Mente]]
 
 ### Descrição
-É a perícia que representa força espiritual, capacidade de comunicação com espíritos e convicção em ideais superiores. 
+Representa força espiritual, capacidade de comunicação com espíritos e convicção em ideais superiores.
 
-Personagens treinados em Espiritualismo possuem um espirito forte e uma grande capacidade de comunicação com seres superiores.
+Personagens treinados em Espiritualismo possuem um espírito forte e grande capacidade de comunicação com seres superiores.
 
 > Exemplo de uso
 >

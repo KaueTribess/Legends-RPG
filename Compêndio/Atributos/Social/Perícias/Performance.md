@@ -1,7 +1,7 @@
 [[Social|<- Social]]
 
 ### Descrição
-É a perícia que representa capacidade de performance artística como música, dança, canto e atuação. 
+Representa capacidade de performance artística como música, dança, canto e atuação.
 
 Personagens treinados em Performance conseguem deleitar multidões através da arte e criar personalidades falsas para convencer através da teatralidade.
 

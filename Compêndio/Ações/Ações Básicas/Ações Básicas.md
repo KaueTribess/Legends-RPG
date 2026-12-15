@@ -1,7 +1,4 @@
-[[Ação|<- Ações]]
-
-### Descrição
-São as ações mais comuns e que praticamente qualquer personagem pode utilizar.
+[[Ações|<- Ações]]
 
 ### Lista
 - [[Abrir Fechadura]].

@@ -1,7 +1,7 @@
 [[Mente|<- Mente]]
 
 ### Descrição
-É a perícia que representa instinto e um sexto sentido. 
+Representa instinto e um sexto sentido.
 
 Personagens treinados em Intuição conseguem pressentir perigos iminentes, detectar emboscadas e intuir as verdadeiras intenções das pessoas.
 

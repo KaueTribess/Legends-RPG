@@ -1,7 +1,7 @@
 [[Conhecimento|<- Conhecimento]]
 
 ### Descrição
-É a perícia que representa conhecimento sobre anatomia, cura, diagnóstico e tratamento de ferimentos e doenças. 
+Representa conhecimento sobre anatomia, cura, diagnóstico e tratamento de ferimentos e doenças.
 
 Personagens treinados em Medicina podem identificar causas de morte, tratar ferimentos e diagnosticar certas doenças.
 

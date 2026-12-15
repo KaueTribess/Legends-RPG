@@ -1,7 +1,7 @@
 [[Mente|<- Mente]]
 
 ### Descrição
-É a perícia que representa força de vontade e capacidade de resistir a influências mentais. 
+Representa força de vontade e capacidade de resistir a influências mentais.
 
 Personagens treinados em Determinação conseguem resistir a manipulações e controles mentais, mantendo seus princípios.
 

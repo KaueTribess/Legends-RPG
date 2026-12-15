@@ -1,7 +1,7 @@
 [[Social|<- Social]]
 
 ### Descrição
-É a perícia que representa capacidade de mentir e enganar personagens de forma convincente.
+Representa capacidade de mentir e enganar personagens de forma convincente.
 
 Personagens treinados em Enganação conseguem criar histórias falsas plausíveis, enganar autoridades e ocultar a verdade.
 

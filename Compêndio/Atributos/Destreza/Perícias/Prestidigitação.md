@@ -2,7 +2,7 @@
 
 
 ### Descrição
-É a perícia que representa manuseio manual, destreza fina e coordenação dos dedos.
+Representa manuseio manual, destreza fina e coordenação dos dedos.
 
 Personagens treinados em Prestidigitação conseguem executar furtos discretos, manipular peças pequenas ou até mesmo costurar com precisão.
 

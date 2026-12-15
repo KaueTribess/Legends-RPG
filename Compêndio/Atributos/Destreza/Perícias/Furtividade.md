@@ -1,7 +1,7 @@
 [[Destreza|<- Destreza]]
 
 ### Descrição
-É a perícia que representa capacidade de se mover em silêncio e permanecer oculto.
+Representa capacidade de se mover em silêncio e permanecer oculto.
 
 Personagens treinados em Furtividade conseguem se infiltrar sem serem detectadas, passar despercebidas em multidões e se manter ocultas nas sombras.
 

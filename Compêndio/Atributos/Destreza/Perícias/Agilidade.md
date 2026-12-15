@@ -1,7 +1,7 @@
 [[Destreza|<- Destreza]]
 
 ### Descrição
-É a perícia que representa velocidade e eficiência nos movimentos. 
+Representa velocidade e eficiência nos movimentos.
 
 Personagens treinados em Agilidade conseguem se mover com velocidade excepcional, realizar movimentos acrobáticos e executar manobras dramáticas em combate.
 

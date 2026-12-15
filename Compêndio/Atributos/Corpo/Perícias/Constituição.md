@@ -1,7 +1,7 @@
 [[Corpo|<- Corpo]]
 
 ### Descrição
-É a perícia que representa sua resistência física, sua capacidade de suportar condições nocivas e sua reserva de energia. 
+Representa resistência física, capacidade de suportar condições nocivas e reserva de energia.
 
 Personagens treinados em [[Constituição]] conseguem resistir a venenos, se recuperar mais rapidamente de machucados e levam mais tempo para se cansar.
 

@@ -1,66 +1,25 @@
-As ações descrevem o que um personagem pode fazer quando a Cena exige controle do tempo.
+### Visão geral
+As ações descrevem o que um personagem pode fazer quando a [[Cenas|Cena]] exige controle do tempo.
 
-Elas definem quanto tempo e atenção uma atividade exige quando é feita sob pressão, seja em um [[Confronto]], uma Perseguição ou uma Investigação tensa.
+Elas definem quanto tempo e atenção uma atividade exige quando é feita sob pressão, seja em um [[Confronto]], uma [[Sistema/Compêndio/Cenas/Tipos/Perseguição/Perseguição|Perseguição]] ou uma [[Investigação]] tensa.
 
-Em Cenas com Rodadas, o custo de uma ação pode ser de 1 a 3 [[Ação|Ações]], 1 [[Reação]] ou 1 [[Ação Livre]].
+### Tipos de ação
+Em Cenas com [[Cenas#Rodadas e Turnos|Rodadas]], o custo de uma ação pode ser de 1 a 3 [[Ação|Ações]], 1 [[Reação]] ou 1 [[Ação Livre]].
 
-Ações e [[Habilidades]] também podem ter custo em horas. O modificador [[Atividade]] indica que seu uso é restrito a uma Cena de Descanso.
+Algumas Ações também podem ter custo em Horas.
 
-Além disso, uma ação pode ter [[Modificadores]], que constituem regras adicionais para aquela ação.
-
-#### Ações Por Turno
-> Em um turno, você possui por padrão 3 [[Ação|Ações]] e 1 [[Reação]].
-> [[Ação Livre|Ações Livres]] podem ser utilizadas de forma indefinida, sem possuir um limite fixo.
-> A quantidade de [[Ação|Ações]] por turno pode mudar devido a [[Condições]], [[Habilidades]] e [[Magias]].
-
-### Tipos
 - [[Ação]].
 - [[Ação Livre]].
 - [[Reação]].
 
-### Lista de Ações Básicas
-- Ações para descanso: Pescar, Caçar, Cozinhar, Vigiar, Criar, Apresentar, Tocar.
-- Usar um item: Usar itens pode utilizar uma quantidade diferente de ações dependendo do seu tipo.
-- Se soltar: 1 Ação
-	- You attempt to escape from being [grabbed](https://2e.aonprd.com/Conditions.aspx?ID=20), [immobilized](https://2e.aonprd.com/Conditions.aspx?ID=24), or [restrained](https://2e.aonprd.com/Conditions.aspx?ID=33). Choose one creature, object, spell effect, hazard, or other impediment imposing any of those conditions on you. Attempt a check using your unarmed attack modifier against the DC of the effect. This is typically the [Athletics](https://2e.aonprd.com/Skills.aspx?ID=3) DC of a creature grabbing you, the [Thievery](https://2e.aonprd.com/Skills.aspx?ID=17) DC of a creature who tied you up, the spell DC for a spell effect, or the listed Escape DC of an object, hazard, or other impediment. You can attempt an [Acrobatics](https://2e.aonprd.com/Skills.aspx?ID=1) or [Athletics](https://2e.aonprd.com/Skills.aspx?ID=3) check instead of using your attack modifier if you choose (but this action still has the [attack](https://2e.aonprd.com/Traits.aspx?ID=15) trait).  
-	**Critical Success** You get free and remove the grabbed, immobilized, and restrained conditions imposed by your chosen target. You can then Stride up to 5 feet.  
-	**Success** You get free and remove the grabbed, immobilized, and restrained conditions imposed by your chosen target.  
-	**Critical Failure** You don't get free, and you can't attempt to Escape again until your next turn.
-- Pular: 1 Ação (Movimento)
-	- You take a short horizontal or vertical jump. Jumping a greater distance requires using the [Athletics](https://2e.aonprd.com/Skills.aspx?ID=3) skill for a [High Jump](https://2e.aonprd.com/Actions.aspx?ID=36) or [Long Jump](https://2e.aonprd.com/Actions.aspx?ID=37).
-	- **Horizontal Jump** up to 10 feet horizontally if your Speed is at least 15 feet, or up to 15 feet horizontally if your Speed is at least 30 feet. You land in the space where your Leap ends (meaning you can typically clear a 5-foot gap, or a 10-foot gap if your Speed is 30 feet or more). You can't make a horizontal Leap if your Speed is less than 15 feet.
-	- **Vertical Jump** up to 3 feet vertically and 5 feet horizontally onto an elevated surface.
-- Preparar: 2 ações (Concentração)
-	- You prepare to use an action that will occur outside your turn. Choose a single action or free action you can use, and designate a trigger. Your turn then ends. If the trigger you designated occurs before the start of your next turn, you can use the chosen action as a reaction (provided you still meet the requirements to use it). You can't Ready a free action that already has a trigger.
-- Procurar: 1 ação (Concentração, Sutil)
-	- You scan an area for signs of creatures or objects, possibly including secret doors or hazards. Choose an area to scan. The GM determines the area you can scan with one Seek action—almost always 30 feet or less in any dimension. The GM might impose a penalty if you search far away from you or adjust the number of actions it takes to Seek a particularly cluttered area.   
-	The GM attempts a single [secret](https://2e.aonprd.com/Traits.aspx?ID=142) Perception check for you and compares the result to the [Stealth](https://2e.aonprd.com/Skills.aspx?ID=15) DCs of any [undetected](https://2e.aonprd.com/Conditions.aspx?ID=39) or [hidden](https://2e.aonprd.com/Conditions.aspx?ID=22) creatures in the area, or the DC to detect each object in the area (as determined by the GM or by someone [Concealing the Object](https://2e.aonprd.com/Actions.aspx?ID=61)). A creature you detect might remain hidden, rather than becoming [observed](https://2e.aonprd.com/Conditions.aspx?ID=27), if you're using an [imprecise](https://2e.aonprd.com/Rules.aspx?ID=412) sense or if an effect (such as [_invisibility_](https://2e.aonprd.com/Spells.aspx?ID=164)) prevents the subject from being observed.  
-	  
-	**Critical Success** Any undetected or hidden creature you critically succeeded against becomes observed by you. You learn the location of objects in the area you critically succeeded against.  
-	**Success** Any undetected creature you succeeded against becomes hidden from you instead of undetected, and any hidden creature you succeeded against becomes observed by you. You learn the location of any object or get a clue to its whereabouts, as determined by the GM.
-- Pegar Cobertura: 1 Ação
-	- **Requirements** You are benefiting from [standard cover](https://2e.aonprd.com/Rules.aspx?ID=2372), are near a feature that allows you to take cover, or are [prone](https://2e.aonprd.com/Conditions.aspx?ID=88).
-	You press yourself against a wall or duck behind an obstacle to take better advantage of cover. If you would have standard cover, you instead gain greater cover, which provides a +4 circumstance bonus to AC; to Reflex saves against area effects; and to [Stealth](https://2e.aonprd.com/Skills.aspx?ID=48) checks to [Hide](https://2e.aonprd.com/Actions.aspx?ID=2404), [Sneak](https://2e.aonprd.com/Actions.aspx?ID=2405), or otherwise avoid detection. Otherwise, you gain standard cover (a +2 circumstance bonus instead). If you're prone, you gain greater cover against ranged attacks. Take Cover lasts until you move from your current space, use an [attack](https://2e.aonprd.com/Traits.aspx?ID=540) action, become [unconscious](https://2e.aonprd.com/Conditions.aspx?ID=95), or end it as a free action.
-- Montar: 1 Ação (Movimento)
-	- **Requirements** You are adjacent to a creature that is at least one size larger than you and is willing to be your mount.
-	You move onto the creature and ride it. If you're already mounted, you can instead use this action to dismount, moving off the mount into a space adjacent to it.
-- Apontar: 1 Ação (Verbal, Manipulação, VIsual)
-	- **Requirements** A creature is [undetected](https://2e.aonprd.com/Conditions.aspx?ID=39) by one or more of your allies but isn't undetected by you.
-	You indicate a creature that you can see to one or more allies, gesturing in a direction and describing the distance verbally. That creature is [hidden](https://2e.aonprd.com/Conditions.aspx?ID=22) to your allies, rather than undetected. This works only for allies who can see you and are in a position where they could potentially detect the target. If your allies can't hear or understand you, they must succeed at a Perception check against the creature's [Stealth](https://2e.aonprd.com/Skills.aspx?ID=15) DC or they misunderstand and believe the target is in a different location.
-- Agarrar: 1 Ação (Ataque):
-	- Permite tentar agarrar uma Criatura dentro do seu alcance corpo a corpo. Você realiza uma rolagem de [[Força]] contra uma rolagem de [[Força]] dele.
-	Caso você seja bem sucedido, o alvo sofre a condição Agarrado enquanto você puder mantê-lo ao seu alcance. Criaturas com dois ou mais tamanhos acima do usuário não podem ser agarradas por esta ação.
-- Empurrar: 1 Ação (Ataque)
-	- aaa
-- Salto a Distância: 2 Ações (Movimento)
-	- aaa
-- Salto em altura: 2 ações (Movimento)
-	- aaa
-- Esconder: 1 ação (Sútil)
-	- Você fica atrás de uma cobertura ou cobertura maior ou dentro de uma ocultação para ficar escondido em vez de observado. O MJ rola seu teste de Furtividade em segredo e compara o resultado à CD de Percepção de cada criatura que o esteja observando e que você tenha cobertura (ou cobertura maior) ou esteja ocultado em relação a elas. Você recebe o bônus de circunstância de cobertura ou cobertura maior em seu teste. Sucesso Se a criatura pudesse vê-lo, você fica escondido em vez de observado. Se estivesse escondido ou indetectado pela criatura, você mantém essa condição. Se obtiver sucesso em ficar escondido para uma criatura e parar de ter cobertura ou cobertura maior ou deixar de estar ocultado contra ela, você fica observado novamente. Você para de estar escondido se fizer qualquer coisa exceto Dar um Passo, Esconder ou Esgueirar. Se tentar Golpear uma criatura, ela permanece desprevenida contra esse ataque e, após ele, você fica observado. Se fizer qualquer outra coisa, você fica observado logo antes de agir, exceto se o MJ determinar o contrário. O MJ pode lhe permitir realizar uma ação particularmente discreta sem ser percebido, possivelmente exigindo outro teste de Furtividade. Se uma criatura usar Buscar para deixá-lo observado para ela, você deve obter sucesso em Esconder-se para ficar escondido para ela novamente.
-- Esgueirar-se: 1 Ação (Movimento, Sútil)
-	- Você pode tentar se mover para outro lugar enquanto está ou permanece indetectado. Ande até metade de sua Velocidade. (Você pode usar Esgueirar enquanto Escalar, Escavar, Nadar ou Voar em vez de Andar se possuir o tipo de movimento correspondente; você deve se mover à metade dessa Velocidade.) Se estiver indetectado por uma criatura e for impossível para essa criatura lhe observar (para uma criatura típica, isto inclui quando você estiver invisível, quando o observador estiver cego ou quando você estiver no escuro e a criatura não puder enxergar na escuridão), em qualquer falha crítica que você rolar em um teste para se Esgueirar, trate o resultado como uma falha. Você também continua indetectado mesmo se perder cobertura ou cobertura maior ou se não estiver ocultado contra essa criatura. Ao final de seu movimento, o MJ rola seu teste de Furtividade em segredo e compara o resultado à CD de Percepção de cada criatura para a qual você estiver escondido ou indetectado no início de seu movimento. Se possuir cobertura ou cobertura maior contra a criatura durante todo o seu Andar, você recebe os +2 de bônus de circunstância da cobertura (ou +4 de uma cobertura maior) em seu teste de Furtividade. Por estar se movendo, o incremento de bônus por Obter Cobertura não se aplica. Você não rola o teste contra uma criatura se, ao final de seu movimento, não estiver ocultado para ela nem possuir cobertura ou cobertura maior contra ela. Você é automaticamente observado por uma criatura dessas. Sucesso Você fica indetectado pela criatura durante seu movimento e permanece indetectado pela criatura ao final dele. Você fica observado assim que fizer qualquer outra coisa além de Dar um Passo, Esconder ou Esgueirar. Se tentar Golpear uma criatura, ela permanece desprevenida contra esse ataque e, após ele, você fica observado. Se fizer qualquer outra coisa, você fica observado logo antes de agir, exceto se o MJ determinar o contrário. O MJ pode permitir que você realize uma ação particularmente discreta sem ser percebido, possivelmente exigindo outro teste de Furtividade. Se falar ou fizer algum barulho deliberadamente alto, você fica escondido em vez de indetectado. Se uma criatura usar Buscar para deixá-lo escondido para ela, você deve obter sucesso em Esgueirar-se para ficar indetectado para ela novamente. Falha Um som revelador ou outro sinal indica sua posição, embora você permaneça escondido. Você fica escondido da criatura durante todo seu movimento e permanece assim. Falha Crítica Você é visto! Você é observado pela criatura durante todo seu movimento e permanece assim. Se estiver invisível e estivesse escondido da criatura, em vez de ser observado durante seu movimento, você fica escondido durante todo seu movimento e permanece assim.
-- Furtar: 1 Ação (Manipulação)
-	- Você tenta pegar um objeto pequeno de outra criatura sem ser percebido. Normalmente, você pode Furtar somente um objeto de Volume insignificante e falha automaticamente se a criatura que possuir o objeto estiver em combate ou em guarda. Faça um teste de Ladroagem para determinar se obtém sucesso em Furtar o objeto. A CD para Furtar normalmente é a CD de Percepção da criatura portando o objeto. Isto assume que o objeto está sendo portado, mas não bem protegido (como uma algibeira cheia de moedas presa com folga ou um objeto dentro de uma algibeira dessas). Se o objeto estiver em um bolso ou protegido de forma similar, você sofre –5 de penalidade em seu teste de Ladroagem. O MJ pode aumentar a CD de seu teste se a natureza do objeto o tornar mais difícil de furtar (como um item muito pequeno em um saco grande, ou uma folha de pergaminho misturada a outros documentos). Você também pode precisar comparar o resultado de seu teste de Ladroagem contra as CDs de Percepção de observadores diferentes da pessoa portando o objeto. O MJ pode diminuir as CDs de Percepção destes observadores se eles estiverem distraídos. Sucesso Você furta o objeto sem o portador perceber, ou um observador não vê que você pega ou tenta pegar o item. Falha O portador do item percebe sua tentativa antes de você conseguir pegar o objeto, ou um observador vê que você pega ou tenta pegar o item. O MJ determina a resposta de qualquer criatura que perceber seu roubo.
-- Estabilizar: 2 Ações (Manipulação)
-	- Requerimentos Você possui ferramentas de curandeiro (página 290). Você presta primeiros socorros a uma criatura adjacente que está morrendo ou sangrando. Se uma criatura estiver morrendo e sangrando, escolha o que está tentando tratar antes de fazer a rolagem. Você pode Administrar Primeiros Socorros novamente para tentar remediar o outro efeito. • Estabilizar Faça um teste de Medicina em uma criatura que esteja com 0 pontos de [[Vida]] e tenha a condição morrendo. A CD é igual a 5 + a CD de rolagem de recuperação dessa criatura (normalmente 15 + o valor de morrendo dela). • Parar Sangramento Faça um teste de Medicina em uma criatura que esteja sofrendo dano persistente de sangramento (página 452), dando a ela uma chance de realizar outro teste simples para remover o dano persistente. A CD normalmente é a CD do efeito que causou o sangramento. Sucesso Se estiver tentando estabilizar, a criatura perde a condição morrendo (mas permanece inconsciente). Se estiver tentando parar sangramento, a criatura faz um teste simples para encerrar o sangramento. Falha Crítica Se estivesse tentando estabilizar, o valor de morrendo da criatura aumenta em 1. Se estivesse tentando parar sangramento, a criatura imediatamente sofre uma quantidade de dano igual ao dano persistente de sangramento dela.
+### Modificadores de Ação
+Modificadores acrescentam regras específicas às ações e habilidades, podendo estabelecer requisitos, restrições ou alterar a forma como são utilizadas.
+
+[[Modificadores|Consultar todos os modificadores]]
+
+### Ações Básicas
+Ações Básicas representam as Ações comuns que todos os personagens podem realizar, desde que cumpram seus requisitos, sem precisar adquirir uma [[Habilidades|Habilidade]] específica.
+
+O catálogo reúne as Ações Básicas, seus custos, requisitos, modificadores e efeitos.
+
+[[Ações Básicas|Consultar todas as ações básicas]]

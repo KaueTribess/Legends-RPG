@@ -1,9 +1,9 @@
 [[Corpo|<- Corpo]]
 
 ### Descrição
-É a perícia que representa capacidade física em atividades como saltos e escalada. 
+Representa capacidade física em atividades como saltos e escalada.
 
-Personagens treinados em Atletismo conseguem realizar façanhas físicas notáveis, pular por grandes obstáculos ou escalar por grandes períodos de tempo.
+Personagens treinados em Atletismo conseguem realizar façanhas físicas notáveis, pular grandes obstáculos ou escalar por grandes períodos de tempo.
 
 > Exemplo de uso
 >
